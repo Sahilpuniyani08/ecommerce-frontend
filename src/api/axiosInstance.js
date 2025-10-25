@@ -25,7 +25,8 @@ api.interceptors.response.use(
 
       localStorage.removeItem("token"); // clear token
 
-      window.dispatchEvent(new CustomEvent("logout"));
+      // Safe redirect for production without useNavigate
+      window.location.replace("/login");
     }
     return Promise.reject(error);
   }
