@@ -8,7 +8,7 @@ const api = axios.create({
 // ✅ Automatically attach token from localStorage to each request
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
-  
+
   if (token) {
     config.headers.Authorization = `Bearer ${token}`;
   }
@@ -25,8 +25,7 @@ api.interceptors.response.use(
 
       localStorage.removeItem("token"); // clear token
 
-      // Redirect to login page
-      window.location.href = "/login";
+      window.dispatchEvent(new CustomEvent("logout"));
     }
     return Promise.reject(error);
   }

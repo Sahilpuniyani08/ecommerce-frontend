@@ -36,7 +36,7 @@ const Login = () => {
 
       if (result && result.success) {
         showSuccess("Login successful!");
-        navigate("/"); // ✅ redirect after login
+        navigate("/"); 
       }
     } catch (err) {
       console.error("Login failed:", err);
