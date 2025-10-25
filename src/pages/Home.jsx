@@ -23,7 +23,7 @@ const Home = () => {
 
 
   return (
-    <div className=' relative min-h-screen overflow-hidden md:px-10 '>
+    <div className='relative space-y-20 min-h-screen overflow-hidden md:px-10 '>
       <HeroSection />
       <Banner background='accentPrimary ' content={bannerItems} />
        <About />

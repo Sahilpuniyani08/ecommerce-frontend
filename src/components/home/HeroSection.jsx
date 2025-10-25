@@ -5,7 +5,7 @@ const HeroSection = () => {
   const navigate = useNavigate()
   return (
     <section id='hero-section'>
-      <div className='absolute top-0 -z-10 inset-x-0 h-[80vh] bg-accentPrimary' />
+      <div className='absolute top-0 -z-10 inset-x-0 h-[60vh] sm:h-[80vh] bg-accentPrimary' />
       <p className="absolute top-[9%] md:top-14 font-playfair -z-10 right-0   translate-x-20 md:translate-x-14  text-[#F5F9FC]/40 text-[5rem] md:text-[12rem] font-semibold tracking-normal">
         Furniqlo
       </p>
