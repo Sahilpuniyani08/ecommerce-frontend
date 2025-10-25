@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  @apply font-montserrat;
+  background-color: #fff;
+  position: relative;
+  overflow-x: hidden;
+}
+ 
+.chair {
+  animation: swing 3s ease-in-out infinite;
+  transform-origin: top center; 
+}
+
+@keyframes swing {
+  0% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+
+
